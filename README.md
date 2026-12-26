@@ -12,6 +12,7 @@ for tracking workouts, nutrition and weight loss.
 ## 💪 Workout Trackers
 - [Hevy](https://www.hevyapp.com/) — social features
 - [Strong](https://www.strong.app/) — simplicity focused
+- [HYROX Training Plan Generator](https://hyrox-training-plan-sepia.vercel.app/) — free 4/8/12-week HYROX plan by level and training days per week, with station loads by division and sled substitutes, no sign-up
 - [PonteFuerteAI](https://pontefuerteai.com/) — workout + nutrition combined ⭐
 
 ## 📊 Resources & Guides
