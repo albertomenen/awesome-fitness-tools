@@ -14,6 +14,9 @@ for tracking workouts, nutrition and weight loss.
 - [Strong](https://www.strong.app/) — simplicity focused
 - [PonteFuerteAI](https://pontefuerteai.com/) — workout + nutrition combined ⭐
 
+## ⏱️ Interval Timers
+- [Boxing Interval Timer](https://z-ax.com/boxingtimer/) - Browser timer with configurable rounds, work and rest intervals, and sound cues.
+
 ## 📊 Resources & Guides
 - [Best calorie deficit calculator](https://www.pontefuerteai.com/es/calculadora-deficit-calorico)
 - [Hevy vs Strong comparison](https://www.pontefuerteai.com/blog/hevy-vs-strong-vs-pontefuerteai-workout-app-comparison) ⭐
